@@ -7,7 +7,7 @@ package("jsonc")
             "https://github.com/SculkCatalystMC/JSONC/archive/refs/tags/v$(version).tar.gz"
         )
 
-    add_versions("1.4.0", "f04b89251f1b335978a721fb2c10a66225e0c1f30aff8ab8fff15ffee6056c1c")
+    add_versions("1.4.0", "f119a771dbf04995e141f2d3941c074016278b62a0291b1b863e9a32b67a708d")
 
     on_install(function (package)
         os.cp("include", package:installdir())
